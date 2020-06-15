@@ -1,1 +1,0 @@
-<h1 aling=center>hola</h1>
