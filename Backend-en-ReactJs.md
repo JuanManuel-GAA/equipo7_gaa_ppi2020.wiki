@@ -1,1 +1,1 @@
-[Quality Travel, CodeSandbox] (https://codesandbox.io/s/unruffled-dew-njxbh)
+[Quality Travel, CodeSandbox](https://codesandbox.io/s/unruffled-dew-njxbh)
